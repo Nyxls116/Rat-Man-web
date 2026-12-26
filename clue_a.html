@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+   <head>
+      <meta charset="UTF-8">
+      <title>线索A-姐姐的遗物</title>
+      <link href="css/style.css" rel="stylesheet" type=""text/css"/>
+   </head>
+   <body>
+      <div style="margin:30px auto;max-width: 600px;">
+            <h3 style="color:#8b0000">现场证物回放</h3>
+            <div style="position:relative;height:350px;border:1px solid#444;overflow:hidden;">
+                <img id="auto-img" src="assets/hezi.jpeg"style="width:100%;height:350px;object-fit:cover;position:absolute;top:0;left:0;transition:opacity 1s;opacity:1;" >
+            </div>
+            <p id="auto-caption" style="color:#aaa;font-style:italic;margin-top:10px;">照片背后的字迹...</p>
+      </div>
+
+      <script>
+        let photos=[
+            {src:"assets/tupian.png",text:"这是姐姐遗物里的照片..."},
+            {src:"assets/wenzi.png",text:"背面写着一行文字..."}
+        ];
+        let index=0;
+        let imgElement=document.getElementById("auto-img");
+        let captionElement=document.getElementById("auto-caption");
+
+        function autoPlay(){
+            imgElement.style.opacity=0;
+            setTimeout(function(){
+                index=(index + 1)%photos.length;
+                imgElement.src=photos[index].src;
+                captionElement.innerText=photos[index].text;
+                imgElement.style.opacity=1; },1000);
+        }
+        setInterval(autoPlay,3000);
+      </script>
+      <h1>【鼠 男】</h1>
+
+      <div class="box">
+        <h1>线索 A:姐姐的遗物</h1>
+         <p>你打开了那个落满灰的木盒。</p>
+         <p>里面是一张泛黄的合照，照片上姐姐的笑容有些僵硬。但在照片的背面，用红笔写着一行扭曲的字:</p>
+
+         <script src="js/back.js"></script>
+         <script>localStorage.setItem("read_a","1");</script>
+      </div>
+
+      <br>
+      <div class="hint" style="margin-top:60px;color:brown">!提示:每个线索页面都藏着关键证据。</div>
+
+   </body>
+</html>

@@ -1,0 +1,45 @@
+     body{
+            background-color: #0a0a0a;
+            color: #d1d1d1;
+            font-family: "Courier New",monospace;
+            text-align:center;
+            padding:50px;
+         }
+         h1{
+            color:#8b0000;
+            font-size:3em;
+            letter-spacing: 5px;
+            text-shadow: 0 0 10px rgba(139,0,0,0.8);
+         }
+
+         .story{
+            max-width: 800px;
+            margin:0 auto 40px auto;
+            font-size:1.1em;
+         }
+
+         .btn{
+            background-color: transparent;
+            color:#d1d1d1;
+            border:1px solid #555;
+            padding:15px 30px;
+            margin:15px;
+            font-size:1.2em;
+            cursor:pointer;
+            transition:all 0.3s;
+            font-family: "Courier New",monospace;
+         }
+
+         .btn:hover{
+            border-color:#8b0000;
+            color:#8b0000;
+            box-shadow:0 0 15px rgba(139,0,0,0.5);
+         }
+
+         #result{
+            margin-top:30px;
+            color:#ffd700;
+            font-weight:bold;
+            font-size:1.2em;
+            height:50px;
+         }
